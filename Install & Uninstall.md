@@ -42,10 +42,12 @@ sudo apt update -y
 > **Note:** `apt install -y postgresql` คือเครื่องที่เราจะให้เป็น Server Database และ ส่วนเครื่องที่ไม่ได้เป็น Database Server หรือ เครื่องที่เป็น Client จะไม่สามารถใช้คำสั่ง เช่น `psql -U postgresql -h <ip-server-database> -p <port>` เพื่อเชื่อมต่อไปยัง Database Server จะไม่สามารถใช้คำสั่งนี้ได้เนื่องต้อง `apt install -y postgresql-client` ก่อนถึงจะสามารถใช้ได้ 
 
 (15.1) Latest Version 
-Server Database
+
+Server
 ```bash
 sudo apt install -y postgresql
 ```
+
 Client
 ```bash
 sudo apt install -y postgresql-client
@@ -53,7 +55,7 @@ sudo apt install -y postgresql-client
 <details><summary>Other version (1-14)</summary>
 
 (14.0)
-Server Databse
+Server
 ```bash
 sudo apt install -y postgresql-14
 ```
@@ -65,10 +67,12 @@ sudo apt install -y postgresql-client-14
 <hr>
 
 (13.4)
-Server Database
+
+Server
 ```bash
 sudo apt install -y postgresql-13
 ```
+
 Client
 ```bash
 sudo apt install -y postgresql-client-13
@@ -77,22 +81,43 @@ sudo apt install -y postgresql-client-13
 <hr>
 
 (12.8)
+
+Server
 ```bash
-sudo apt install -y postgresql-12 postgresql-client-12
+sudo apt install -y postgresql-12
+```
+
+Client
+```bash
+sudo apt install -y postgresql-client-12
 ```
 
 <hr>
 
 (11.13)
+
+Server
 ```bash
-sudo apt install -y postgresql-11 postgresql-client-11
+sudo apt install -y postgresql-11
+```
+
+Client
+```bash
+sudo apt install -y postgresql-client-11
 ```
 
 <hr>
 
 (10.18)
+
+Server
 ```bash
-sudo apt install -y postgresql-10 postgresql-client-10
+sudo apt install -y postgresql-10
+```
+
+Client
+```bash
+sudo apt install -y postgresql-client-10
 ```
 
 <hr>
