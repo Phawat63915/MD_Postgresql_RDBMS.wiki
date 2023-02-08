@@ -1,8 +1,10 @@
-# How to Install & Uninstall
+# Install & Uninstall PostgreSQL Database Server and Client
 
 > **Tip:** หากต้องการติดตั้ง PostgreSQL ในระบบปฏิบัติการอื่นๆ สามารถดูได้ที่ [PostgreSQL Download](https://www.postgresql.org/download/) หรือ [PostgreSQL Wiki](https://wiki.postgresql.org/wiki/Detailed_installation_guides)
 
-**Operating system list**
+คู่มือนี้ครอบคลุมการติดตั้งและกำหนดค่า PostgreSQL Database Server & Client บน 👇 
+
+#### Operating system list
 - [Ubuntu 22.04 LTS, 20.04 LTS, 18.04 LTS and Debian 11, 10, 9](#ubuntu-2204-lts-2004-lts-1804-lts-and-debian-11-10-9)
 - [Red Hat Enterprise, Rocky, or Oracle version 9, 8](#red-hat-enterprise-rocky-or-oracle-version-9-8)
 - [Red Hat Enterprise, CentOS 6, Scientific or Oracle version 7](#red-hat-enterprise-centos-scientific-or-oracle-version-7)
