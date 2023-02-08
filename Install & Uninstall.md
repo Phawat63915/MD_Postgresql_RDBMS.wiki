@@ -500,7 +500,7 @@ sudo apt-get --purge remove postgresql postgresql-* -y && sudo rm -rf /var/lib/p
 
 ### Install
 
-**Step 1: Enable PostgreSQL 15 Package Repository**
+#### Step 1: Enable PostgreSQL 15 Package Repository
 1. Add PostgreSQL Package Repository (หากไม่มีให้เพิ่มเข้าไป)
 
 <details><summary>Red Hat Enterprise, Rocky, or Oracle 9</summary>
@@ -523,7 +523,7 @@ sudo dnf install -y https://download.postgresql.org/pub/repos/yum/reporpms/EL-8-
 sudo dnf -qy module disable postgresql
 ```
 
-**Step 2: Install PostgreSQL 15 Database Server and Client Select a version next step**
+#### Step 2: Install PostgreSQL 15 Database Server and Client Select a version next step
 
 <details><summary>(15.1) Latest Version </summary>
 
@@ -531,7 +531,7 @@ sudo dnf -qy module disable postgresql
 sudo dnf install -y postgresql15-server postgresql15-client
 ```
 
-**Step 3: Start PostgreSQL Database Server**
+#### Step 3: Start PostgreSQL Database Server
 
 ```bash
 sudo /usr/pgsql-15/bin/postgresql-15-setup initdb
@@ -539,7 +539,7 @@ sudo systemctl enable postgresql-15
 sudo systemctl start postgresql-15
 ```
 
-**Step 4: Check PostgreSQL Database Server Status**
+#### Step 4: Check PostgreSQL Database Server Status
 
 ```bash
 systemctl status postgresql-15
@@ -553,7 +553,7 @@ systemctl status postgresql-15
 sudo dnf install -y postgresql14-server postgresql14-client
 ```
 
-**Step 3: Start PostgreSQL Database Server**
+#### Step 3: Start PostgreSQL Database Server
 
 ```bash
 sudo /usr/pgsql-14/bin/postgresql-14-setup initdb
@@ -561,7 +561,7 @@ sudo systemctl enable postgresql-14
 sudo systemctl start postgresql-14
 ```
 
-**Step 4: Check PostgreSQL Database Server Status**
+#### Step 4: Check PostgreSQL Database Server Status
 
 ```bash
 systemctl status postgresql-14
@@ -575,7 +575,7 @@ systemctl status postgresql-14
 sudo dnf install -y postgresql13-server postgresql13-client
 ```
 
-**Step 3: Start PostgreSQL Database Server**
+#### Step 3: Start PostgreSQL Database Server
 
 ```bash
 sudo /usr/pgsql-13/bin/postgresql-13-setup initdb
@@ -583,7 +583,7 @@ sudo systemctl enable postgresql-13
 sudo systemctl start postgresql-13
 ```
 
-**Step 4: Check PostgreSQL Database Server Status**
+#### Step 4: Check PostgreSQL Database Server Status
 
 ```bash
 systemctl status postgresql-13
@@ -597,7 +597,7 @@ systemctl status postgresql-13
 sudo dnf install -y postgresql12-server postgresql12-client
 ```
 
-**Step 3: Start PostgreSQL Database Server**
+#### Step 3: Start PostgreSQL Database Server
 
 ```bash
 sudo /usr/pgsql-12/bin/postgresql-12-setup initdb
@@ -605,7 +605,7 @@ sudo systemctl enable postgresql-12
 sudo systemctl start postgresql-12
 ```
 
-**Step 4: Check PostgreSQL Database Server Status**
+#### Step 4: Check PostgreSQL Database Server Status
 
 ```bash
 systemctl status postgresql-12
@@ -619,7 +619,7 @@ systemctl status postgresql-12
 sudo dnf install -y postgresql11-server postgresql11-client
 ```
 
-**Step 3: Start PostgreSQL Database Server**
+#### Step 3: Start PostgreSQL Database Server
 
 ```bash
 sudo /usr/pgsql-11/bin/postgresql-11-setup initdb
@@ -627,7 +627,7 @@ sudo systemctl enable postgresql-11
 sudo systemctl start postgresql-11
 ```
 
-**Step 4: Check PostgreSQL Database Server Status**
+#### Step 4: Check PostgreSQL Database Server Status
 
 ```bash
 systemctl status postgresql-11
@@ -635,7 +635,7 @@ systemctl status postgresql-11
 
 </details>
 
-**Step 5: Check PostgreSQL Version**
+#### Step 5: Check PostgreSQL Version
 ```bash
 sudo -u postgres psql -c "SELECT version();"
 ```
@@ -658,13 +658,13 @@ sudo apt-get --purge remove postgresql postgresql-* -y && sudo rm -rf /var/lib/p
 
 ### Install
 
-**Step 1: Enable PostgreSQL 15 Package Repository**
+#### Step 1: Enable PostgreSQL 15 Package Repository
 1. Add PostgreSQL Package Repository (หากไม่มีให้เพิ่มเข้าไป)
 ```bash
 sudo yum install -y https://download.postgresql.org/pub/repos/yum/reporpms/EL-7-x86_64/pgdg-redhat-repo-latest.noarch.rpm
 ```
 
-**Step 2: Install PostgreSQL 15 Database Server and (Select a version to Next Step)**
+#### Step 2: Install PostgreSQL 15 Database Server and (Select a version to Next Step)
 
 <details><summary>(15.1) Latest Version </summary>
 
@@ -672,7 +672,7 @@ sudo yum install -y https://download.postgresql.org/pub/repos/yum/reporpms/EL-7-
 sudo yum install -y postgresql15-server
 ```
 
-**Step 3: Start PostgreSQL Database Server**
+#### Step 3: Start PostgreSQL Database Server
 
 ```bash
 sudo /usr/pgsql-15/bin/postgresql-15-setup initdb
@@ -680,7 +680,7 @@ sudo systemctl enable postgresql-15
 sudo systemctl start postgresql-15
 ```
 
-**Step 4: Check PostgreSQL Database Server Status**
+#### Step 4: Check PostgreSQL Database Server Status
 
 ```bash
 systemctl status postgresql-15
@@ -694,7 +694,7 @@ systemctl status postgresql-15
 sudo yum install -y postgresql14-server
 ```
 
-**Step 3: Start PostgreSQL Database Server**
+#### Step 3: Start PostgreSQL Database Server
 
 ```bash
 sudo /usr/pgsql-14/bin/postgresql-14-setup initdb
@@ -702,7 +702,7 @@ sudo systemctl enable postgresql-14
 sudo systemctl start postgresql-14
 ```
 
-**Step 4: Check PostgreSQL Database Server Status**
+#### Step 4: Check PostgreSQL Database Server Status
 
 ```bash
 systemctl status postgresql-14
@@ -716,7 +716,7 @@ systemctl status postgresql-14
 sudo yum install -y postgresql13-server
 ```
 
-**Step 3: Start PostgreSQL Database Server**
+#### Step 3: Start PostgreSQL Database Server
 
 ```bash
 sudo /usr/pgsql-13/bin/postgresql-13-setup initdb
@@ -724,7 +724,7 @@ sudo systemctl enable postgresql-13
 sudo systemctl start postgresql-13
 ```
 
-**Step 4: Check PostgreSQL Database Server Status**
+#### Step 4: Check PostgreSQL Database Server Status
 
 ```bash
 systemctl status postgresql-13
@@ -738,7 +738,7 @@ systemctl status postgresql-13
 sudo yum install -y postgresql12-server
 ```
 
-**Step 3: Start PostgreSQL Database Server**
+#### Step 3: Start PostgreSQL Database Server
 
 ```bash
 sudo /usr/pgsql-12/bin/postgresql-12-setup initdb
@@ -746,7 +746,7 @@ sudo systemctl enable postgresql-12
 sudo systemctl start postgresql-12
 ```
 
-**Step 4: Check PostgreSQL Database Server Status**
+#### Step 4: Check PostgreSQL Database Server Status
 
 ```bash
 systemctl status postgresql-12
@@ -760,7 +760,7 @@ systemctl status postgresql-12
 sudo yum install -y postgresql11-server
 ```
 
-**Step 3: Start PostgreSQL Database Server**
+#### Step 3: Start PostgreSQL Database Server
 
 ```bash
 sudo /usr/pgsql-11/bin/postgresql-11-setup initdb
@@ -768,7 +768,7 @@ sudo systemctl enable postgresql-11
 sudo systemctl start postgresql-11
 ```
 
-**Step 4: Check PostgreSQL Database Server Status**
+#### Step 4: Check PostgreSQL Database Server Status
 
 ```bash
 systemctl status postgresql-11
@@ -777,7 +777,7 @@ systemctl status postgresql-11
 </details>
 
 
-**Step 5: Check PostgreSQL Version**
+#### Step 5: Check PostgreSQL Version
 ```bash
 sudo -u postgres psql -c "SELECT version();"
 ```
@@ -803,13 +803,13 @@ sudo apt-get --purge remove postgresql postgresql-* -y && sudo rm -rf /var/lib/p
 
 ### Install
 
-**Step 1: Enable PostgreSQL 15 Package Repository**
+#### Step 1: Enable PostgreSQL 15 Package Repository
 1. Add PostgreSQL Package Repository (หากไม่มีให้เพิ่มเข้าไป)
 ```bash
 sudo yum install -y https://download.postgresql.org/pub/repos/yum/reporpms/EL-6-x86_64/pgdg-redhat-repo-latest.noarch.rpm
 ```
 
-**Step 2: Install PostgreSQL 15 Database Server and (Select a version to Next Step)**
+#### Step 2: Install PostgreSQL 15 Database Server and (Select a version to Next Step)
 
 <details><summary>(15.1) Latest Version </summary>
 
@@ -817,7 +817,7 @@ sudo yum install -y https://download.postgresql.org/pub/repos/yum/reporpms/EL-6-
 sudo yum install -y postgresql15-server
 ```
 
-**Step 3: Start PostgreSQL Database Server**
+#### Step 3: Start PostgreSQL Database Server
 
 ```bash
 sudo service postgresql-15 initdb
@@ -825,7 +825,7 @@ sudo chkconfig postgresql-15 on
 sudo service postgresql-15 start
 ```
 
-**Step 4: Check PostgreSQL Database Server Status**
+#### Step 4: Check PostgreSQL Database Server Status
 
 ```bash
 systemctl status postgresql-15
@@ -839,7 +839,7 @@ systemctl status postgresql-15
 sudo yum install -y postgresql14-server
 ```
 
-**Step 3: Start PostgreSQL Database Server**
+#### Step 3: Start PostgreSQL Database Server
 
 ```bash
 sudo service postgresql-14 initdb
@@ -847,7 +847,7 @@ sudo chkconfig postgresql-14 on
 sudo service postgresql-14 start
 ```
 
-**Step 4: Check PostgreSQL Database Server Status**
+#### Step 4: Check PostgreSQL Database Server Status
 
 ```bash
 systemctl status postgresql-14
@@ -861,7 +861,7 @@ systemctl status postgresql-14
 sudo yum install -y postgresql13-server
 ```
 
-**Step 3: Start PostgreSQL Database Server**
+#### Step 3: Start PostgreSQL Database Server
 
 ```bash
 sudo service postgresql-13 initdb
@@ -869,7 +869,7 @@ sudo chkconfig postgresql-13 on
 sudo service postgresql-13 start
 ```
 
-**Step 4: Check PostgreSQL Database Server Status**
+#### Step 4: Check PostgreSQL Database Server Status
 
 ```bash
 systemctl status postgresql-13
@@ -883,7 +883,7 @@ systemctl status postgresql-13
 sudo yum install -y postgresql12-server
 ```
 
-**Step 3: Start PostgreSQL Database Server**
+#### Step 3: Start PostgreSQL Database Server
 
 ```bash
 sudo service postgresql-12 initdb
@@ -891,7 +891,7 @@ sudo chkconfig postgresql-12 on
 sudo service postgresql-12 start
 ```
 
-**Step 4: Check PostgreSQL Database Server Status**
+#### Step 4: Check PostgreSQL Database Server Status
 
 ```bash
 systemctl status postgresql-12
@@ -905,7 +905,7 @@ systemctl status postgresql-12
 sudo yum install -y postgresql11-server
 ```
 
-**Step 3: Start PostgreSQL Database Server**
+#### Step 3: Start PostgreSQL Database Server
 
 ```bash
 sudo service postgresql-11 initdb
@@ -913,7 +913,7 @@ sudo chkconfig postgresql-11 on
 sudo service postgresql-11 start
 ```
 
-**Step 4: Check PostgreSQL Database Server Status**
+#### Step 4: Check PostgreSQL Database Server Status
 
 ```bash
 systemctl status postgresql-11
@@ -921,7 +921,7 @@ systemctl status postgresql-11
 
 </details>
 
-**Step 5: Check PostgreSQL Version**
+#### Step 5: Check PostgreSQL Version
 ```bash
 sudo -u postgres psql -c "SELECT version();"
 ```
@@ -945,7 +945,7 @@ sudo apt-get --purge remove postgresql postgresql-* -y && sudo rm -rf /var/lib/p
 
 ### Install
 
-**Step 1: Enable PostgreSQL 15 Package Repository**
+#### Step 1: Enable PostgreSQL 15 Package Repository
 1. Add PostgreSQL Package Repository (หากไม่มีให้เพิ่มเข้าไป)
 
 <details><summary>Fedora version 37</summary>
@@ -965,7 +965,7 @@ sudo dnf install -y https://download.postgresql.org/pub/repos/yum/reporpms/F-36-
 </details>
 
 
-**Step 2: Install PostgreSQL 15 Database Server and Client (Select a version to Next Step)**
+#### Step 2: Install PostgreSQL 15 Database Server and Client (Select a version to Next Step)
 
 <details><summary>(15.1) Latest Version </summary>
 
@@ -973,7 +973,7 @@ sudo dnf install -y https://download.postgresql.org/pub/repos/yum/reporpms/F-36-
 sudo dnf install -y postgresql15-server postgresql15-client
 ```
 
-**Step 3: Start PostgreSQL Database Server**
+#### Step 3: Start PostgreSQL Database Server
 
 ```bash
 sudo /usr/pgsql-15/bin/postgresql-15-setup initdb
@@ -981,7 +981,7 @@ sudo systemctl enable postgresql-15
 sudo systemctl start postgresql-15
 ```
 
-**Step 4: Check PostgreSQL Database Server Status**
+#### Step 4: Check PostgreSQL Database Server Status
 
 ```bash
 systemctl status postgresql-15
@@ -995,7 +995,7 @@ systemctl status postgresql-15
 sudo dnf install -y postgresql14-server postgresql14-client
 ```
 
-**Step 3: Start PostgreSQL Database Server**
+#### Step 3: Start PostgreSQL Database Server
 
 ```bash
 sudo /usr/pgsql-14/bin/postgresql-14-setup initdb
@@ -1003,7 +1003,7 @@ sudo systemctl enable postgresql-14
 sudo systemctl start postgresql-14
 ```
 
-**Step 4: Check PostgreSQL Database Server Status**
+#### Step 4: Check PostgreSQL Database Server Status
 
 ```bash
 systemctl status postgresql-14
@@ -1017,7 +1017,7 @@ systemctl status postgresql-14
 sudo dnf install -y postgresql13-server postgresql13-client
 ```
 
-**Step 3: Start PostgreSQL Database Server**
+#### Step 3: Start PostgreSQL Database Server
 
 ```bash
 sudo /usr/pgsql-13/bin/postgresql-13-setup initdb
@@ -1025,7 +1025,7 @@ sudo systemctl enable postgresql-13
 sudo systemctl start postgresql-13
 ```
 
-**Step 4: Check PostgreSQL Database Server Status**
+#### Step 4: Check PostgreSQL Database Server Status
 
 ```bash
 systemctl status postgresql-13
@@ -1039,7 +1039,7 @@ systemctl status postgresql-13
 sudo dnf install -y postgresql12-server postgresql12-client
 ```
 
-**Step 3: Start PostgreSQL Database Server**
+#### Step 3: Start PostgreSQL Database Server
 
 ```bash
 sudo /usr/pgsql-12/bin/postgresql-12-setup initdb
@@ -1047,7 +1047,7 @@ sudo systemctl enable postgresql-12
 sudo systemctl start postgresql-12
 ```
 
-**Step 4: Check PostgreSQL Database Server Status**
+#### Step 4: Check PostgreSQL Database Server Status
 
 ```bash
 systemctl status postgresql-12
@@ -1061,7 +1061,7 @@ systemctl status postgresql-12
 sudo dnf install -y postgresql11-server postgresql11-client
 ```
 
-**Step 3: Start PostgreSQL Database Server**
+#### Step 3: Start PostgreSQL Database Server
 
 ```bash
 sudo /usr/pgsql-11/bin/postgresql-11-setup initdb
@@ -1069,7 +1069,7 @@ sudo systemctl enable postgresql-11
 sudo systemctl start postgresql-11
 ```
 
-**Step 4: Check PostgreSQL Database Server Status**
+#### Step 4: Check PostgreSQL Database Server Status
 
 ```bash
 systemctl status postgresql-11
@@ -1077,7 +1077,7 @@ systemctl status postgresql-11
 
 </details>
 
-**Step 5: Check PostgreSQL Version**
+#### Step 5: Check PostgreSQL Version
 ```bash
 sudo -u postgres psql -c "SELECT version();"
 ```
