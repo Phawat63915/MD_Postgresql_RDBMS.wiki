@@ -1,6 +1,6 @@
 # Install & Uninstall PostgreSQL Database Server and Client
 
-> **Tip:** หากต้องการติดตั้ง PostgreSQL ในระบบปฏิบัติการอื่นๆ สามารถดูได้ที่ [PostgreSQL Download](https://www.postgresql.org/download/) หรือ [PostgreSQL Wiki](https://wiki.postgresql.org/wiki/Detailed_installation_guides)
+> **Tip:** หากต้องการติดตั้ง PostgreSQL ในระบบปฏิบัติการอื่นๆ ดูเพิ่มเติมที่ [PostgreSQL Download](https://www.postgresql.org/download/) หรือ [PostgreSQL Wiki](https://wiki.postgresql.org/wiki/Detailed_installation_guides)
 
 คู่มือนี้ครอบคลุมการติดตั้งและกำหนดค่า PostgreSQL Database Server & Client บน [👇](#operating-system-list) ระบบปฏิบัติการต่อไปนี้
 
