@@ -96,8 +96,10 @@ sudo apt install -y postgresql-10 postgresql-client-10
 ```
 
 <hr>
-Client
+
 (9.6.23)
+
+Client
 ```bash
 sudo apt install -y postgresql-9.6
 ```
@@ -105,10 +107,11 @@ Server
 ```bash
 sudo apt install -y postgresql-client-9.6
 ```
-
 <hr>
-Client
+
 (9.5.27)
+
+Client
 ```bash
 sudo apt install -y postgresql-9.5
 ```
@@ -116,10 +119,11 @@ Server
 ```bash
 sudo apt install -y postgresql-client-9.5
 ```
-
 <hr>
-Client
+
 (9.4.32)
+
+Client
 ```bash
 sudo apt install -y postgresql-9.4
 ```
@@ -127,10 +131,11 @@ Server
 ```bash
 sudo apt install -y postgresql-client-9.4
 ```
-
 <hr>
-Client
+
 (9.3.27)
+
+Client
 ```bash
 sudo apt install -y postgresql-9.3
 ```
@@ -138,10 +143,11 @@ Server
 ```bash
 sudo apt install -y postgresql-client-9.3
 ```
-
 <hr>
-Client
+
 (9.2.24)
+
+Client
 ```bash
 sudo apt install -y postgresql-9.2
 ```
@@ -149,10 +155,11 @@ Server
 ```bash
 sudo apt install -y postgresql-client-9.2
 ```
-
 <hr>
-Client
+
 (9.1.24)
+
+Client
 ```bash
 sudo apt install -y postgresql-9.1
 ```
@@ -160,10 +167,11 @@ Server
 ```bash
 sudo apt install -y postgresql-client-9.1
 ```
-
 <hr>
-Client
+
 (9.0.24)
+
+Client
 ```bash
 sudo apt install -y postgresql-9.0
 ```
@@ -171,10 +179,11 @@ Server
 ```bash
 sudo apt install -y postgresql-client-9.0
 ```
-
 <hr>
-Client
+
 (8.4.23)
+
+Client
 ```bash
 sudo apt install -y postgresql-8.4
 ```
@@ -182,10 +191,11 @@ Server
 ```bash
 sudo apt install -y postgresql-client-8.4
 ```
-
 <hr>
-Client
+
 (8.3.23)
+
+Client
 ```bash
 sudo apt install -y postgresql-8.3
 ```
@@ -193,10 +203,11 @@ Server
 ```bash
 sudo apt install -y postgresql-client-8.3
 ```
-
 <hr>
-Client
+
 (8.2.23)
+
+Client
 ```bash
 sudo apt install -y postgresql-8.2
 ```
@@ -204,10 +215,11 @@ Server
 ```bash
 sudo apt install -y postgresql-client-8.2
 ```
-
 <hr>
-Client
+
 (8.1.23)
+
+Client
 ```bash
 sudo apt install -y postgresql-8.1
 ```
@@ -215,10 +227,11 @@ Server
 ```bash
 sudo apt install -y postgresql-client-8.1
 ```
-
 <hr>
-Client
+
 (8.0.23)
+
+Client
 ```bash
 sudo apt install -y postgresql-8.0
 ```
@@ -226,10 +239,11 @@ Server
 ```bash
 sudo apt install -y postgresql-client-8.0
 ```
-
 <hr>
-Client
+
 (7.4.25)
+
+Client
 ```bash
 sudo apt install -y postgresql-7.4
 ```
@@ -237,10 +251,11 @@ Server
 ```bash
 sudo apt install -y postgresql-client-7.4
 ```
-
 <hr>
-Client
+
 (7.3.26)
+
+Client
 ```bash
 sudo apt install -y postgresql-7.3
 ```
@@ -248,10 +263,11 @@ Server
 ```bash
 sudo apt install -y postgresql-client-7.3
 ```
-
 <hr>
-Client
+
 (7.2.5)
+
+Client
 ```bash
 sudo apt install -y postgresql-7.2
 ```
@@ -259,10 +275,11 @@ Server
 ```bash
 sudo apt install -y postgresql-client-7.2
 ```
-
 <hr>
-Client
+
 (7.1.5)
+
+Client
 ```bash
 sudo apt install -y postgresql-7.1
 ```
@@ -270,10 +287,11 @@ Server
 ```bash
 sudo apt install -y postgresql-client-7.1
 ```
-
 <hr>
-Client
+
 (7.0.5)
+
+Client
 ```bash
 sudo apt install -y postgresql-7.0
 ```
@@ -281,10 +299,11 @@ Server
 ```bash
 sudo apt install -y postgresql-client-7.0
 ```
-
 <hr>
-Client
+
 (6.5.5)
+
+Client
 ```bash
 sudo apt install -y postgresql-6.5
 ```
@@ -292,10 +311,11 @@ Server
 ```bash
 sudo apt install -y postgresql-client-6.5
 ```
-
 <hr>
-Client
+
 (6.4.5)
+
+Client
 ```bash
 sudo apt install -y postgresql-6.4
 ```
@@ -303,10 +323,11 @@ Server
 ```bash
 sudo apt install -y postgresql-client-6.4
 ```
-
 <hr>
-Client
+
 (6.3.5)
+
+Client
 ```bash
 sudo apt install -y postgresql-6.3
 ```
@@ -314,10 +335,11 @@ Server
 ```bash
 sudo apt install -y postgresql-client-6.3
 ```
-
 <hr>
-Client
+
 (6.2.5)
+
+Client
 ```bash
 sudo apt install -y postgresql-6.2
 ```
@@ -325,10 +347,11 @@ Server
 ```bash
 sudo apt install -y postgresql-client-6.2
 ```
-
 <hr>
-Client
+
 (6.1.5)
+
+Client
 ```bash
 sudo apt install -y postgresql-6.1
 ```
@@ -336,10 +359,11 @@ Server
 ```bash
 sudo apt install -y postgresql-client-6.1
 ```
-
 <hr>
-Client
+
 (6.0.5)
+
+Client
 ```bash
 sudo apt install -y postgresql-6.0
 ```
@@ -347,10 +371,11 @@ Server
 ```bash
 sudo apt install -y postgresql-client-6.0
 ```
-
 <hr>
-Client
+
 (5.0.5)
+
+Client
 ```bash
 sudo apt install -y postgresql-5.0
 ```
@@ -358,10 +383,11 @@ Server
 ```bash
 sudo apt install -y postgresql-client-5.0
 ```
-
 <hr>
-Client
+
 (4.4.5)
+
+Client
 ```bash
 sudo apt install -y postgresql-4.0
 ```
@@ -369,10 +395,11 @@ Server
 ```bash
 sudo apt install -y postgresql-client-4.0
 ```
-
 <hr>
-Client
+
 (3.3.5)
+
+Client
 ```bash
 sudo apt install -y postgresql-3.0
 ```
@@ -380,10 +407,11 @@ Server
 ```bash
 sudo apt install -y postgresql-client-3.0
 ```
-
 <hr>
-Client
+
 (2.2.5)
+
+Client
 ```bash
 sudo apt install -y postgresql-2.0
 ```
@@ -391,10 +419,11 @@ Server
 ```bash
 sudo apt install -y postgresql-client-2.0
 ```
-
 <hr>
-Client
+
 (1.1.5)
+
+Client
 ```bash
 sudo apt install -y postgresql-1.0
 ```
@@ -402,7 +431,6 @@ Server
 ```bash
 sudo apt install -y postgresql-client-1.0
 ```
-
 
 </details>
 
