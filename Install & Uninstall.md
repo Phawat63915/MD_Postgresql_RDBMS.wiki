@@ -39,7 +39,7 @@ sudo apt update -y
 ```
 #### Step 2: Install PostgreSQL Database Server and Client
 
-> **Note:** `apt install -y postgresql` คือเครื่องที่เราจะให้เป็น Server Database และ ส่วนเครื่องที่ไม่ได้เป็น Database Server หรือ เครื่องที่เป็น Client จะไม่สามารถใช้คำสั่ง เช่น `psql -U postgresql -h <ip-server-database> -p <port>` เพื่อเชื่อมต่อไปยัง Database Server จะไม่สามารถใช้คำสั่งนี้ได้เนื่องต้อง `apt install -y postgresql-client` ก่อนถึงจะสามารถใช้ได้ 
+> **Note:** `apt install -y postgresql` คือเครื่องที่เราจะให้เป็น Database Server และ ส่วนเครื่องที่ไม่ได้เป็น Database Server หรือ เครื่องที่เป็น Client จะไม่สามารถใช้คำสั่ง เช่น `psql -U postgresql -h <ip-server-database> -p <port>` เพื่อเชื่อมต่อไปยัง Database Server จะไม่สามารถใช้คำสั่งนี้ได้เนื่องต้อง `apt install -y postgresql-client` ก่อนถึงจะสามารถใช้ได้ 
 
 (15.1) Latest Version 
 
