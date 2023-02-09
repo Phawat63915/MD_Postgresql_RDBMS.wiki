@@ -5,11 +5,11 @@
 คู่มือนี้ครอบคลุมการติดตั้งและกำหนดค่า PostgreSQL Database Server & Client บน [👇](#operating-system-list) ระบบปฏิบัติการต่อไปนี้
 
 #### Operating system list
-- [Ubuntu and Debian](#ubuntu-debian)
-- [Red Hat Enterprise, Rocky, or Oracle version 9, 8](#red-hat-enterprise-rocky-or-oracle-version-9-8)
-- [Red Hat Enterprise, CentOS 6, Scientific or Oracle version 7](#red-hat-enterprise-centos-scientific-or-oracle-version-7)
-- [Red Hat Enterprise, CentOS 7, Scientific or Oracle version 6](#red-hat-enterprise-centos-scientific-or-oracle-version-6)
-- [Fedora version 37, 36](#fedora-version-37-36)
+- [Ubuntu and Debian](#ubuntu-debian) (Linux)
+- [Red Hat Enterprise, Rocky, or Oracle version 9, 8](#red-hat-enterprise-rocky-or-oracle-version-9-8) (Linux)
+- [Red Hat Enterprise, CentOS 6, Scientific or Oracle version 7](#red-hat-enterprise-centos-scientific-or-oracle-version-7) (Linux)
+- [Red Hat Enterprise, CentOS 7, Scientific or Oracle version 6](#red-hat-enterprise-centos-scientific-or-oracle-version-6) (Linux)
+- [Fedora version 37, 36](#fedora-version-37-36) (Linux)
 
 ## Ubuntu, Debian
 
