@@ -11,7 +11,7 @@
 - [Red Hat Enterprise, CentOS 7, Scientific or Oracle version 6](#red-hat-enterprise-centos-scientific-or-oracle-version-6)
 - [Fedora version 37, 36](#fedora-version-37-36)
 
-## Ubuntu 22.04 LTS, 20.04 LTS, 18.04 LTS and Debian 11, 10, 9
+## Ubuntu, Debian
 
 - Ubuntu 22.04 LTS
 - Ubuntu 20.04 LTS
