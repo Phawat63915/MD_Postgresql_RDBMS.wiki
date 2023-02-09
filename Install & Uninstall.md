@@ -478,6 +478,7 @@ systemctl status postgresql
 sudo -u postgres psql -c "SELECT version();"
 ```
 พิมแล้วพิม <kbd>:q</kbd> เพื่อออก จาก ☝
+
 OR:
 ```bash
 psql --version
