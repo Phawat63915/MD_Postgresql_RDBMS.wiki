@@ -496,6 +496,8 @@ sudo vi /etc/postgresql/15/main/pg_hba.conf
 ```bash
 host    all             all             0.0.0.0/0            md5
 ```
+เพื่อให้ PostgreSQL รับการเชื่อมต่อจากทุกเครื่อง โดยใช้รหัสผ่านเข้ารหัสด้วย MD5
+
 
 ### Uninstall
 ใช้คำสั่งต่อไปนี้เพื่อลบ PostgreSQL ออกจากเครื่องทั้งหมด
