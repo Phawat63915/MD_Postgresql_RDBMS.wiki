@@ -122,7 +122,7 @@ sudo apt install -y postgresql-client-10
 
 <hr>
 
-(9.6.23)
+(9.6.23) (!) Unable to cluster
 
 Client
 ```bash
@@ -134,7 +134,7 @@ sudo apt install -y postgresql-client-9.6
 ```
 <hr>
 
-(9.5.27)
+(9.5.27) (!) Unable to cluster
 
 Client
 ```bash
@@ -146,7 +146,7 @@ sudo apt install -y postgresql-client-9.5
 ```
 <hr>
 
-(9.4.32)
+(9.4.32) (!) Unable to cluster
 
 Client
 ```bash
@@ -158,7 +158,7 @@ sudo apt install -y postgresql-client-9.4
 ```
 <hr>
 
-(9.3.27)
+(9.3.27) (!) Unable to cluster
 
 Client
 ```bash
@@ -170,7 +170,7 @@ sudo apt install -y postgresql-client-9.3
 ```
 <hr>
 
-(9.2.24)
+(9.2.24) (!) Unable to cluster
 
 Client
 ```bash
@@ -182,7 +182,7 @@ sudo apt install -y postgresql-client-9.2
 ```
 <hr>
 
-(9.1.24)
+(9.1.24) (!) Unable to cluster
 
 Client
 ```bash
@@ -194,7 +194,7 @@ sudo apt install -y postgresql-client-9.1
 ```
 <hr>
 
-(9.0.24)
+(9.0.24) (!) Unable to cluster
 
 Client
 ```bash
@@ -206,7 +206,7 @@ sudo apt install -y postgresql-client-9.0
 ```
 <hr>
 
-(8.4.23)
+(8.4.23) (!) Unable to cluster
 
 Client
 ```bash
@@ -218,7 +218,7 @@ sudo apt install -y postgresql-client-8.4
 ```
 <hr>
 
-(8.3.23)
+(8.3.23) (!) Unable to cluster
 
 Client
 ```bash
@@ -230,7 +230,7 @@ sudo apt install -y postgresql-client-8.3
 ```
 <hr>
 
-(8.2.23)
+(8.2.23) (!) Unable to cluster
 
 Client
 ```bash
@@ -242,7 +242,7 @@ sudo apt install -y postgresql-client-8.2
 ```
 <hr>
 
-(8.1.23)
+(8.1.23) (!) Unable to cluster
 
 Client
 ```bash
@@ -254,7 +254,7 @@ sudo apt install -y postgresql-client-8.1
 ```
 <hr>
 
-(8.0.23)
+(8.0.23) (!) Unable to cluster
 
 Client
 ```bash
@@ -266,7 +266,7 @@ sudo apt install -y postgresql-client-8.0
 ```
 <hr>
 
-(7.4.25)
+(7.4.25) (!) Unable to cluster
 
 Client
 ```bash
@@ -278,7 +278,7 @@ sudo apt install -y postgresql-client-7.4
 ```
 <hr>
 
-(7.3.26)
+(7.3.26) (!) Unable to cluster
 
 Client
 ```bash
@@ -290,7 +290,7 @@ sudo apt install -y postgresql-client-7.3
 ```
 <hr>
 
-(7.2.5)
+(7.2.5) (!) Unable to cluster
 
 Client
 ```bash
@@ -302,7 +302,7 @@ sudo apt install -y postgresql-client-7.2
 ```
 <hr>
 
-(7.1.5)
+(7.1.5) (!) Unable to cluster
 
 Client
 ```bash
@@ -314,7 +314,7 @@ sudo apt install -y postgresql-client-7.1
 ```
 <hr>
 
-(7.0.5)
+(7.0.5) (!) Unable to cluster
 
 Client
 ```bash
@@ -326,7 +326,7 @@ sudo apt install -y postgresql-client-7.0
 ```
 <hr>
 
-(6.5.5)
+(6.5.5) (!) Unable to cluster
 
 Client
 ```bash
@@ -338,7 +338,7 @@ sudo apt install -y postgresql-client-6.5
 ```
 <hr>
 
-(6.4.5)
+(6.4.5) (!) Unable to cluster
 
 Client
 ```bash
@@ -350,7 +350,7 @@ sudo apt install -y postgresql-client-6.4
 ```
 <hr>
 
-(6.3.5)
+(6.3.5) (!) Unable to cluster
 
 Client
 ```bash
@@ -362,7 +362,7 @@ sudo apt install -y postgresql-client-6.3
 ```
 <hr>
 
-(6.2.5)
+(6.2.5) (!) Unable to cluster
 
 Client
 ```bash
@@ -374,7 +374,7 @@ sudo apt install -y postgresql-client-6.2
 ```
 <hr>
 
-(6.1.5)
+(6.1.5) (!) Unable to cluster
 
 Client
 ```bash
@@ -386,7 +386,7 @@ sudo apt install -y postgresql-client-6.1
 ```
 <hr>
 
-(6.0.5)
+(6.0.5) (!) Unable to cluster
 
 Client
 ```bash
@@ -398,7 +398,7 @@ sudo apt install -y postgresql-client-6.0
 ```
 <hr>
 
-(5.0.5)
+(5.0.5) (!) Unable to cluster
 
 Client
 ```bash
@@ -410,7 +410,7 @@ sudo apt install -y postgresql-client-5.0
 ```
 <hr>
 
-(4.4.5)
+(4.4.5) (!) Unable to cluster
 
 Client
 ```bash
@@ -422,7 +422,7 @@ sudo apt install -y postgresql-client-4.0
 ```
 <hr>
 
-(3.3.5)
+(3.3.5) (!) Unable to cluster
 
 Client
 ```bash
@@ -434,7 +434,7 @@ sudo apt install -y postgresql-client-3.0
 ```
 <hr>
 
-(2.2.5)
+(2.2.5) (!) Unable to cluster
 
 Client
 ```bash
@@ -446,7 +446,7 @@ sudo apt install -y postgresql-client-2.0
 ```
 <hr>
 
-(1.1.5)
+(1.1.5) (!) Unable to cluster
 
 Client
 ```bash
