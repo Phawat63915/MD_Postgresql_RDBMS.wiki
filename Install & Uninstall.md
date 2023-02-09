@@ -483,14 +483,19 @@ OR:
 psql --version
 ```
 
-#### Step 6: Config PostgreSQL
+#### Step 6: Config PostgreSQL Host
+ตั้งค่าให้ PostgreSQL รับการเชื่อมต่อจากภายนอกเครื่อง โดยการแก้ไขไฟล์ `pg_hba.conf` ดังนี้
 
-`vi /etc/postgresql/{version}/main/pg_hba.conf`
-- {version} คือเวอร์ชั้น PostgreSQL ที่ติดตั้ง เช่น หากเป็น `15`
+`vi /etc/postgresql/^VERSION^/main/pg_hba.conf`
+- **^VERSION^** คือเวอร์ชั้น PostgreSQL ที่ติดตั้ง เช่น หากเป็น `15`
 ```bash
 sudo vi /etc/postgresql/15/main/pg_hba.conf
 ```
 
+เพิ่มบรรทัดดังนี้
+```bash
+host    all             all             0.0.0.0/0            md5
+```
 
 ### Uninstall
 ใช้คำสั่งต่อไปนี้เพื่อลบ PostgreSQL ออกจากเครื่องทั้งหมด
