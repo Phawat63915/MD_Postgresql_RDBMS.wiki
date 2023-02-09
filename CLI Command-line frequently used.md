@@ -1,15 +1,15 @@
 # Database Server Command
 
-> **Note:** เครื่องที่เป็น Database Server คือเครื่องที่ติดตั้ง Postgres Database
+> **Note:** เครื่องที่เป็น Database Server คือเครื่องที่ติดตั้ง Postgres Database เครื่องที่เราติดตั้งฐานข้อมูล
 
-## Connection psql terminal Database
+#### Connection psql terminal Database
 
 เข้าไป psql terminal โดยไม่ต้องใช้รหัส
 ```bash
 sudo -u postgres psql
 ```
 
-## Set postgres Superuser password
+#### Set Superuser password
 
 ทำตามหัว [Connection psql terminal Database](#connection-psql-terminal-database) แล้วใช้คำสั่งต่อไปนี้
 
