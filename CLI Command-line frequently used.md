@@ -1,14 +1,18 @@
-# Psql commands
+# Database Server Command
 
+> **Note:** เครื่องที่เป็น Database Server คือเครื่องที่ติดตั้ง Postgres Database
 
-## Configuration
+## Connection psql terminal Database
 
-### ตั้งรหัสผ่าน postgres ใหม่ หรือ สำหรับติกตั้งครั้งแรก
-
-เข้า psql terminal โดยใช้ user postgres หรือ superuser
+เข้าไป psql terminal โดยไม่ต้องใช้รหัส
 ```bash
 sudo -u postgres psql
 ```
+
+## Set postgres Superuser password
+
+ทำตามหัว [Connection psql terminal Database](#connection-psql-terminal-database) แล้วใช้คำสั่งต่อไปนี้
+
 ตั้งรหัสผ่าน postgres ใหม่ `ALTER USER postgres WITH PASSWORD '<new_password>'`
 ```psql
 ALTER USER postgres WITH PASSWORD '23';
@@ -17,3 +21,7 @@ ALTER USER postgres WITH PASSWORD '23';
 ```psql
 \q
 ```
+
+
+# Client
+
