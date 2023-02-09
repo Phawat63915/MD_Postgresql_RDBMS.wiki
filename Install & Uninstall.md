@@ -122,7 +122,7 @@ sudo apt install -y postgresql-client-10
 
 <hr>
 
-(9.6.23) (!) Unable to cluster on `pg_upgradecluster` !
+(9.6.23) (!) Unable to cluster not have `pg_upgradecluster` !
 
 Client
 ```bash
@@ -134,7 +134,7 @@ sudo apt install -y postgresql-client-9.6
 ```
 <hr>
 
-(9.5.27) (!) Unable to cluster on `pg_upgradecluster` !
+(9.5.27) (!) Unable to cluster not have `pg_upgradecluster` !
 
 Client
 ```bash
@@ -146,7 +146,7 @@ sudo apt install -y postgresql-client-9.5
 ```
 <hr>
 
-(9.4.32) (!) Unable to cluster on `pg_upgradecluster` !
+(9.4.32) (!) Unable to cluster not have `pg_upgradecluster` !
 
 Client
 ```bash
@@ -158,7 +158,7 @@ sudo apt install -y postgresql-client-9.4
 ```
 <hr>
 
-(9.3.27) (!) Unable to cluster on `pg_upgradecluster` !
+(9.3.27) (!) Unable to cluster not have `pg_upgradecluster` !
 
 Client
 ```bash
@@ -170,7 +170,7 @@ sudo apt install -y postgresql-client-9.3
 ```
 <hr>
 
-(9.2.24) (!) Unable to cluster on `pg_upgradecluster` !
+(9.2.24) (!) Unable to cluster not have `pg_upgradecluster` !
 
 Client
 ```bash
@@ -182,7 +182,7 @@ sudo apt install -y postgresql-client-9.2
 ```
 <hr>
 
-(9.1.24) (!) Unable to cluster on `pg_upgradecluster` !
+(9.1.24) (!) Unable to cluster not have `pg_upgradecluster` !
 
 Client
 ```bash
@@ -194,7 +194,7 @@ sudo apt install -y postgresql-client-9.1
 ```
 <hr>
 
-(9.0.24) (!) Unable to cluster on `pg_upgradecluster` !
+(9.0.24) (!) Unable to cluster not have `pg_upgradecluster` !
 
 Client
 ```bash
@@ -206,7 +206,7 @@ sudo apt install -y postgresql-client-9.0
 ```
 <hr>
 
-(8.4.23) (!) Unable to cluster on `pg_upgradecluster` !
+(8.4.23) (!) Unable to cluster not have `pg_upgradecluster` !
 
 Client
 ```bash
@@ -218,7 +218,7 @@ sudo apt install -y postgresql-client-8.4
 ```
 <hr>
 
-(8.3.23) (!) Unable to cluster on `pg_upgradecluster` !
+(8.3.23) (!) Unable to cluster not have `pg_upgradecluster` !
 
 Client
 ```bash
@@ -230,7 +230,7 @@ sudo apt install -y postgresql-client-8.3
 ```
 <hr>
 
-(8.2.23) (!) Unable to cluster on `pg_upgradecluster` !
+(8.2.23) (!) Unable to cluster not have `pg_upgradecluster` !
 
 Client
 ```bash
