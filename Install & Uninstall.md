@@ -473,10 +473,11 @@ systemctl status postgresql
 ```
 
 **Step 5: Check PostgreSQL Version**
-`sudo -u postgres psql -c "SELECT version();` หลังจากพิมแล้วพิม <kbd>:q</kbd> เพื่อออก
+
 ```bash
 sudo -u postgres psql -c "SELECT version();"
 ```
+พิมแล้วพิม <kbd>:q</kbd> เพื่อออก จาก ☝
 OR:
 ```bash
 psql --version
