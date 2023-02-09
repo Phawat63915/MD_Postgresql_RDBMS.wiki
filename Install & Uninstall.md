@@ -7,8 +7,8 @@
 #### Operating system list
 - [Ubuntu and Debian](#ubuntu-debian) (Linux)
 - [Red Hat Enterprise, Rocky, or Oracle version 9, 8](#red-hat-enterprise-rocky-or-oracle-version-9-8) (Linux)
-- [CentOS 6, Red Hat Enterprise , Scientific or Oracle version 7](#red-hat-enterprise-centos-scientific-or-oracle-version-7) (Linux)
-- [Red Hat Enterprise, CentOS 7, Scientific or Oracle version 6](#red-hat-enterprise-centos-scientific-or-oracle-version-6) (Linux)
+- [CentOS 6, Red Hat Enterprise, Scientific or Oracle version 7](#red-hat-enterprise-centos-scientific-or-oracle-version-7) (Linux)
+- [CentOS 7, Red Hat Enterprise, Scientific or Oracle version 6](#red-hat-enterprise-centos-scientific-or-oracle-version-6) (Linux)
 - [Fedora version 37, 36](#fedora-version-37-36) (Linux)
 
 ## Ubuntu, Debian
