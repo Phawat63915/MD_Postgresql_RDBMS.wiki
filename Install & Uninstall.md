@@ -459,20 +459,19 @@ sudo apt install -y postgresql-client-1.0
 
 </details>
 
-**Step 3: Start PostgreSQL Database Server**
+#### Step 3: Start PostgreSQL Database Server
 
 ```bash
 sudo systemctl enable postgresql
 sudo systemctl start postgresql
 ```
 
-**Step 4: Check PostgreSQL Database Server Status**
+#### Step 4: Check PostgreSQL Database Server Status
 
 ```bash
 systemctl status postgresql
 ```
-
-**Step 5: Check PostgreSQL Version**
+#### Step 5: Check PostgreSQL Version
 
 ```bash
 sudo -u postgres psql -c "SELECT version();"
@@ -483,6 +482,15 @@ OR:
 ```bash
 psql --version
 ```
+
+#### Step 6: Config PostgreSQL
+
+`vi /etc/postgresql/{version}/main/pg_hba.conf`
+- {version} คือเวอร์ชั้น PostgreSQL ที่ติดตั้ง เช่น หากเป็น `15`
+```bash
+sudo vi /etc/postgresql/15/main/pg_hba.conf
+```
+
 
 ### Uninstall
 ใช้คำสั่งต่อไปนี้เพื่อลบ PostgreSQL ออกจากเครื่องทั้งหมด
