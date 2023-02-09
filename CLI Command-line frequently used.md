@@ -4,7 +4,7 @@
 
 ### Connection psql terminal Database
 
-เข้าไป psql terminal โดยไม่ต้องใช้รหัส
+เข้าไป psql terminal โดยไม่ต้องใช้รหัส หรือ superuser ใน Database Server โดยใช้คำสั่งต่อไปนี้
 ```bash
 sudo -u postgres psql
 ```
