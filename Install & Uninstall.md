@@ -492,7 +492,7 @@ psql --version
 sudo vi /etc/postgresql/15/main/pg_hba.conf
 ```
 
-เพิ่มบรรทัดดังนี้
+เพิ่มบรรทัดใหม่นี้ที่ `pg_hba.conf` config file
 ```bash
 host    all             all             0.0.0.0/0            md5
 ```
