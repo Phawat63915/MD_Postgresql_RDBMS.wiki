@@ -282,7 +282,7 @@ host    all             all             0.0.0.0/0            md5
 ```
 เพื่อให้ PostgreSQL รับการเชื่อมต่อจากทุกเครื่อง โดยใช้รหัสผ่านเข้ารหัสด้วย MD5
 
-หากต้องการเข้าจากเครื่องอื่นๆ หรือ clisnt `listen_addresses` ให้เป็น `*` หรือ `<interface-ip-address>` ที่ไฟล์ `postgresql.conf` ดังนี้
+เพื่อให้สามารถเข้าจากเครื่องอื่นๆ หรือ clinet ตั้ง `listen_addresses` ให้เป็น `*` หรือ `<interface-ip-address>` ที่ไฟล์ `postgresql.conf` โดยพิมคำสั่งดังนี้
 ```bash
 sudo vi /etc/postgresql/15/main/postgresql.conf
 ```
