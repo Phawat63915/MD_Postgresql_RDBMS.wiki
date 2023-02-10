@@ -46,6 +46,8 @@ ALTER USER postgres WITH PASSWORD 'phawatsorratat';
 
 ### Auto Login
 
+> **Note:** ดุเพิ่มเติมที่ [libpq-envars](https://www.postgresql.org/docs/current/libpq-envars.html) ดู ENV อื่นๆ
+
 #### Windoes 
 ให้ set ENV
 `set PGPASSWORD=<password>`
