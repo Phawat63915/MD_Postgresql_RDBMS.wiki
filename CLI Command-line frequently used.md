@@ -44,6 +44,25 @@ ALTER USER postgres WITH PASSWORD 'phawatsorratat';
 `psql -h 192.168.56.52 -p 5432 -U postgres -W 23`
 ```
 
+### Auto Login
+
+#### Windoes 
+ให้ set ENV
+`set PGPASSWORD=<password>`
+```bash
+set PGPASSWORD=123
+```
+จากนั้น ทำตามหัวข้อ  [Remote Connection](#remote-connection)
+
+
+#### Linux
+ให้ set ENV
+`export PGPASSWORD=<password>`
+```bash
+export PGPASSWORD=123
+```
+จากนั้น ทำตามหัวข้อ  [Remote Connection](#remote-connection)
+
 # Psql (SQL)
 
 Command
