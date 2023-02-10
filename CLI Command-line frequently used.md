@@ -28,6 +28,8 @@ ALTER USER postgres WITH PASSWORD 'phawatsorratat';
 
 ### Remote Connection
 
+> **Note:** ดูคำสั่งเพิ่มเติมให้พิมพ์ `psql --help` ใน Command-line
+
 เชื่อมต่อไปยัง Database Server ที่อยู่ที่เครื่องอื่น โดยใช้คำสั่งต่อไปนี้
 
 `psql -h <host> -p <port> -U <username> -W <password>`
@@ -41,3 +43,29 @@ ALTER USER postgres WITH PASSWORD 'phawatsorratat';
 ```bash
 `psql -h 192.168.56.52 -p 5432 -U postgres -W 23`
 ```
+
+# Psql (SQL)
+
+Command
+- `\h` คือ คำสั่งดูคำสั่งทั้งหมด หรือ help
+- `\l` คือ คำสั่งดู Database ทั้งหมด
+- `\c <DATABASE_NAME>` คือ คำสั่งเชื่อมต่อไปยัง Database ที่ต้องการ
+- `\d` คือ คำสั่งดู Table ทั้งหมด
+- `\d <TABLE_NAME>` คือ คำสั่งดู Table ที่ต้องการ
+- `\du` คือ คำสั่งดู User ทั้งหมด
+- `\q` คือ คำสั่งออกจาก psql terminal
+
+Sql
+- `CREATE DATABASE <DATABASE_NAME>` คือ คำสั่งสร้าง Database
+- `DROP DATABASE <DATABASE_NAME>` คือ คำสั่งลบ Database
+- `CREATE TABLE <TABLE_NAME> (<COLUMN_NAME> <DATA_TYPE>);` คือ คำสั่งสร้าง Table
+- `DROP TABLE <TABLE_NAME>` คือ คำสั่งลบ Table
+- `INSERT INTO <TABLE_NAME> (<COLUMN_NAME>) VALUES (<VALUE>);` คือ คำสั่งเพิ่มข้อมูล
+- `SELECT * FROM <TABLE_NAME>` คือ คำสั่งดูข้อมูลทั้งหมด
+- `SELECT <COLUMN_NAME> FROM <TABLE_NAME>` คือ คำสั่งดูข้อมูลที่ต้องการ
+- `UPDATE <TABLE_NAME> SET <COLUMN_NAME> = <VALUE> WHERE <COLUMN_NAME> = <VALUE>` คือ คำสั่งแก้ไขข้อมูล
+- `DELETE FROM <TABLE_NAME> WHERE <COLUMN_NAME> = <VALUE>` คือ คำสั่งลบข้อมูล
+- `ALTER TABLE <TABLE_NAME> ADD COLUMN <COLUMN_NAME> <DATA_TYPE>` คือ คำสั่งเพิ่ม Column
+- `ALTER TABLE <TABLE_NAME> DROP COLUMN <COLUMN_NAME>` คือ คำสั่งลบ Column
+- `ALTER TABLE <TABLE_NAME> RENAME COLUMN <COLUMN_NAME> TO <NEW_COLUMN_NAME>` คือ คำสั่งเปลี่ยนชื่อ Column
+- `ALTER TABLE <TABLE_NAME> RENAME TO <NEW_TABLE_NAME>` คือ คำสั่งเปลี่ยนชื่อ Table
